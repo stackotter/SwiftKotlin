@@ -19,11 +19,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/swiftlang/swift-java.git",
-            branch: "main"
+            .upToNextMinor(from: "0.2.0")
         ),
         .package(
-            url: "https://github.com/PureSwift/JavaLang.git",
-            branch: "master"
+            url: "https://github.com/stackotter/SwiftJavaLang.git",
+            .upToNextMinor(from: "0.2.0")
         )
     ],
     targets: [
@@ -55,11 +55,11 @@ let package = Package(
                 ),
                 .product(
                     name: "JavaLang",
-                    package: "JavaLang"
+                    package: "SwiftJavaLang"
                 ),
                 .product(
                     name: "JavaLangUtil",
-                    package: "JavaLang"
+                    package: "SwiftJavaLang"
                 ),
                 "Kotlin"
             ],
