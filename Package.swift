@@ -18,12 +18,12 @@ let package = Package(
     ],
     dependencies: [
         .package(
-            url: "https://github.com/swiftlang/swift-java.git",
-            .upToNextMinor(from: "0.2.0")
+            url: "https://github.com/stackotter/swift-java.git",
+            .upToNextMinor(from: "0.5.1"),
         ),
         .package(
             url: "https://github.com/stackotter/SwiftJavaLang.git",
-            .upToNextMinor(from: "0.2.0")
+            .upToNextMinor(from: "0.3.0")
         )
     ],
     targets: [
